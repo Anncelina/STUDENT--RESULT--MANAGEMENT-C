@@ -1,17 +1,12 @@
-# Student Result Management System using C
+# ATM Simulation System in C
 
-## Description
-This mini project is developed using C language. It takes student marks
-as input and calculates total, average, grade, and result.
+## Overview
+Simple ATM project using C language.
 
-## Concepts Used
-- Functions
-- Conditional statements
-- Basic input/output
+## Features
+- Deposit
+- Withdraw
+- Balance Check
 
-## How to Run
-gcc student_result.c -o result
-./result
-
-## Author
-Ann Celina R
+## Language
+C Programming
